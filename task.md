@@ -1,0 +1,38 @@
+# Task List - Constituency Intelligence OS
+
+- [x] Project Scaffolding
+  - [x] Initialize `package.json` with React, Vite, Tailwind CSS v4, Lucide Icons, and Firebase
+  - [x] Create `vite.config.js` and PostCSS config
+  - [x] Create `index.html` with Google Fonts
+  - [x] Create `.env.example` and set up standard `.env` template
+  - [x] Set up global CSS with Tailwind imports (`src/index.css`)
+- [x] Core Infrastructure
+  - [x] Setup `src/firebase.js` (Auth, Firestore, Storage initialization)
+  - [x] Setup `src/gemini.js` (Raw Gemini fetch API utility with structured JSON output instructions)
+- [x] UI Shell & Authentication
+  - [x] Create `src/components/Navbar.jsx` with responsive glassmorphism design
+  - [x] Create `src/components/AuthModal.jsx` for MP demo authentication
+- [x] Citizen Complaint Portal
+  - [x] Design form with text description, category, and location dropdowns
+  - [x] Implement Speech-to-Text via Web Speech API
+  - [x] Implement Photo Upload to Firebase Storage with local preview
+  - [x] Integrate Gemini API for extraction of structured JSON (`category`, `severity`, `summary`, `sentiment`)
+  - [x] Connect submission to Firestore `complaints` collection
+- [x] MP Dashboard
+  - [x] Implement real-time feed fetching from Firestore
+  - [x] Design Interactive SVG Ward Map (Wards 1-5) color-coded by complaint priority
+  - [x] Design Analytics Tab showing SVG Charts (sentiment, severity, categories)
+  - [x] Implement Gemini Clustering routine to group similar complaints
+  - [x] Design Clustered Complaint view with priority scoring (`severity * frequency`)
+  - [x] Create status update selector (New, In Progress, Resolved) updating Firestore
+  - [x] Integrate AI Memo & Response Generator
+- [x] Opportunity Finder
+  - [x] Define demographics & infrastructure gaps JSON dataset
+  - [x] Create Opportunity Finder view displaying gap metrics
+  - [x] Integrate Gemini analysis to identify underserved areas and suggest 2-3 development opportunities
+- [x] Config & Documentation
+  - [x] Create `firestore.rules` and `storage.rules`
+  - [x] Create comprehensive `README.md` with setup steps
+- [x] Verification
+  - [x] Run build test to check code integrity
+  - [x] Create `walkthrough.md` with validation summaries

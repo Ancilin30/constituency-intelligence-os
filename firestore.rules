@@ -1,0 +1,16 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Complaints collection security rules
+    match /complaints/{complaintId} {
+      // Anyone can submit a complaint (enabling anonymous citizen feedback)
+      allow create: if true;
+      
+      // Only authenticated users (such as Members of Parliament or officers) can query, read, or update complaints
+      allow read, update, delete: if request.auth != null;
+    }
+    
+  }
+}
